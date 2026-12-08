@@ -1,0 +1,190 @@
+{
+  "_note": "Beta knowledge base. All content to be reviewed by Veterinary College Bidar faculty before release. Kannada to be proof-read.",
+  "labels": ["Bidri", "Deoni", "Gir", "Hallikar", "Kenguri", "Murrah", "Sirohi"],
+  "breeds": {
+    "Bidri": {
+      "name": {"en": "Bidri", "kn": "ಬೀದರಿ"},
+      "species": "goat",
+      "emoji": "🐐",
+      "type": {"en": "Meat", "kn": "ಮಾಂಸ"},
+      "origin": {"en": "Bidar district, Karnataka", "kn": "ಬೀದರ್ ಜಿಲ್ಲೆ, ಕರ್ನಾಟಕ"},
+      "traits": {
+        "en": ["Medium-sized goat", "Mostly black coat", "Hardy; suited to the dry Deccan plateau", "Registered indigenous breed of Bidar"],
+        "kn": ["ಮಧ್ಯಮ ಗಾತ್ರದ ಮೇಕೆ", "ಹೆಚ್ಚಾಗಿ ಕಪ್ಪು ಬಣ್ಣ", "ಒಣ ಡೆಕ್ಕನ್ ಪ್ರದೇಶಕ್ಕೆ ಹೊಂದಿಕೊಂಡಿದೆ", "ಬೀದರ್‌ನ ನೋಂದಾಯಿತ ದೇಶೀಯ ತಳಿ"]
+      },
+      "about": {
+        "en": "A local goat of the Bidar region reared mainly for meat by small and marginal farmers.",
+        "kn": "ಬೀದರ್ ಪ್ರದೇಶದ ಸ್ಥಳೀಯ ಮೇಕೆ, ಮುಖ್ಯವಾಗಿ ಮಾಂಸಕ್ಕಾಗಿ ಸಣ್ಣ ರೈತರು ಸಾಕುತ್ತಾರೆ."
+      }
+    },
+    "Deoni": {
+      "name": {"en": "Deoni", "kn": "ದೇವಣಿ"},
+      "species": "cattle",
+      "emoji": "🐄",
+      "type": {"en": "Dual-purpose (milk + draught)", "kn": "ದ್ವಿ-ಉದ್ದೇಶ (ಹಾಲು + ಉಳುಮೆ)"},
+      "origin": {"en": "Latur (Maharashtra) and Bidar (Karnataka)", "kn": "ಲಾತೂರ್ (ಮಹಾರಾಷ್ಟ್ರ) ಮತ್ತು ಬೀದರ್ (ಕರ್ನಾಟಕ)"},
+      "traits": {
+        "en": ["White coat with black spots or patches", "Prominent, slightly bulging forehead", "Long drooping ears", "Medium to large, well-built body"],
+        "kn": ["ಬಿಳಿ ಮೈ ಮೇಲೆ ಕಪ್ಪು ಚುಕ್ಕೆ ಅಥವಾ ಮಚ್ಚೆಗಳು", "ಎದ್ದು ಕಾಣುವ ಹಣೆ", "ಉದ್ದವಾದ ಜೋತುಬಿದ್ದ ಕಿವಿಗಳು", "ಮಧ್ಯಮದಿಂದ ದೊಡ್ಡ ಗಟ್ಟಿಮುಟ್ಟಾದ ದೇಹ"]
+      },
+      "about": {
+        "en": "A hardy dual-purpose breed of the Bidar–Latur belt; cows give moderate milk and bullocks are good for farm work.",
+        "kn": "ಬೀದರ್–ಲಾತೂರ್ ಪ್ರದೇಶದ ದ್ವಿ-ಉದ್ದೇಶ ತಳಿ; ಹಸುಗಳು ಮಧ್ಯಮ ಹಾಲು ನೀಡುತ್ತವೆ, ಎತ್ತುಗಳು ಕೃಷಿ ಕೆಲಸಕ್ಕೆ ಉತ್ತಮ."
+      }
+    },
+    "Gir": {
+      "name": {"en": "Gir", "kn": "ಗಿರ್"},
+      "species": "cattle",
+      "emoji": "🐄",
+      "type": {"en": "Dairy", "kn": "ಹಾಲು"},
+      "origin": {"en": "Gir forest, Gujarat (reared widely)", "kn": "ಗಿರ್ ಅರಣ್ಯ, ಗುಜರಾತ್ (ವ್ಯಾಪಕವಾಗಿ ಸಾಕಲಾಗುತ್ತದೆ)"},
+      "traits": {
+        "en": ["Red to red-and-white speckled coat", "Domed, convex forehead", "Long pendulous, leaf-like ears", "Horns curve back and then upward"],
+        "kn": ["ಕೆಂಪು ಅಥವಾ ಕೆಂಪು-ಬಿಳಿ ಚುಕ್ಕೆ ಮೈ", "ಗುಮ್ಮಟದಂತಹ ಉಬ್ಬಿದ ಹಣೆ", "ಎಲೆಯಂತಹ ಉದ್ದ ಜೋತು ಕಿವಿಗಳು", "ಹಿಂದಕ್ಕೆ ಮತ್ತು ಮೇಲಕ್ಕೆ ಬಾಗಿದ ಕೊಂಬುಗಳು"]
+      },
+      "about": {
+        "en": "One of India's best-known indigenous dairy breeds, valued for milk yield and heat tolerance.",
+        "kn": "ಭಾರತದ ಪ್ರಸಿದ್ಧ ದೇಶೀಯ ಹಾಲಿನ ತಳಿ; ಹಾಲಿನ ಇಳುವರಿ ಮತ್ತು ಶಾಖ ಸಹಿಷ್ಣುತೆಗೆ ಹೆಸರಾಗಿದೆ."
+      }
+    },
+    "Hallikar": {
+      "name": {"en": "Hallikar", "kn": "ಹಳ್ಳಿಕಾರ್"},
+      "species": "cattle",
+      "emoji": "🐂",
+      "type": {"en": "Draught", "kn": "ಉಳುಮೆ / ಕೃಷಿ ಕೆಲಸ"},
+      "origin": {"en": "Mysuru, Mandya, Tumakuru, Hassan (Karnataka)", "kn": "ಮೈಸೂರು, ಮಂಡ್ಯ, ತುಮಕೂರು, ಹಾಸನ (ಕರ್ನಾಟಕ)"},
+      "traits": {
+        "en": ["Grey to grey-white coat", "Long horns sweeping up and backward", "Compact, muscular body; fast walker", "Narrow face with a bulging forehead"],
+        "kn": ["ಬೂದು ಅಥವಾ ಬೂದು-ಬಿಳಿ ಮೈ", "ಮೇಲಕ್ಕೆ ಮತ್ತು ಹಿಂದಕ್ಕೆ ಬಾಗಿದ ಉದ್ದ ಕೊಂಬುಗಳು", "ಗಟ್ಟಿಮುಟ್ಟಾದ ಸ್ನಾಯುಬದ್ಧ ದೇಹ; ವೇಗದ ನಡಿಗೆ", "ಉಬ್ಬಿದ ಹಣೆ, ಕಿರಿದಾದ ಮುಖ"]
+      },
+      "about": {
+        "en": "Karnataka's famous draught breed, prized for strength and endurance in ploughing and carting.",
+        "kn": "ಕರ್ನಾಟಕದ ಪ್ರಸಿದ್ಧ ಉಳುಮೆ ತಳಿ; ಶಕ್ತಿ ಮತ್ತು ಸಹಿಷ್ಣುತೆಗೆ ಹೆಸರಾಗಿದೆ."
+      }
+    },
+    "Kenguri": {
+      "name": {"en": "Kenguri", "kn": "ಕೆಂಗುರಿ"},
+      "species": "sheep",
+      "emoji": "🐑",
+      "type": {"en": "Meat", "kn": "ಮಾಂಸ"},
+      "origin": {"en": "Raichur and Koppal (Karnataka)", "kn": "ರಾಯಚೂರು ಮತ್ತು ಕೊಪ್ಪಳ (ಕರ್ನಾಟಕ)"},
+      "traits": {
+        "en": ["Dark brown to black coat", "Coarse hair rather than fine wool", "Tall, leggy frame", "Hardy under dry, hot conditions"],
+        "kn": ["ಗಾಢ ಕಂದು ಅಥವಾ ಕಪ್ಪು ಮೈ", "ಒರಟು ಕೂದಲು", "ಎತ್ತರದ ಉದ್ದ ಕಾಲುಗಳ ದೇಹ", "ಬಿಸಿ, ಒಣ ಹವಾಮಾನಕ್ಕೆ ಸಹಿಷ್ಣು"]
+      },
+      "about": {
+        "en": "A meat sheep of north-east Karnataka, also called Tenguri; valued for mutton and hardiness.",
+        "kn": "ಈಶಾನ್ಯ ಕರ್ನಾಟಕದ ಮಾಂಸದ ಕುರಿ (ತೆಂಗುರಿ ಎಂದೂ ಕರೆಯುತ್ತಾರೆ)."
+      }
+    },
+    "Murrah": {
+      "name": {"en": "Murrah", "kn": "ಮುರ್ರಾ"},
+      "species": "buffalo",
+      "emoji": "🐃",
+      "type": {"en": "Dairy", "kn": "ಹಾಲು"},
+      "origin": {"en": "Haryana (reared widely)", "kn": "ಹರಿಯಾಣ (ವ್ಯಾಪಕವಾಗಿ ಸಾಕಲಾಗುತ್ತದೆ)"},
+      "traits": {
+        "en": ["Jet-black coat", "Short horns tightly curled into rings", "Deep, wedge-shaped body", "Well-developed udder"],
+        "kn": ["ಗಾಢ ಕಪ್ಪು ಮೈ", "ಸುರುಳಿಯಾಗಿ ಸುತ್ತಿದ ಸಣ್ಣ ಕೊಂಬುಗಳು", "ಆಳವಾದ ಬೆಣೆ ಆಕಾರದ ದೇಹ", "ಚೆನ್ನಾಗಿ ಬೆಳೆದ ಕೆಚ್ಚಲು"]
+      },
+      "about": {
+        "en": "India's leading dairy buffalo breed, known for high milk yield with high fat content.",
+        "kn": "ಭಾರತದ ಪ್ರಮುಖ ಹಾಲಿನ ಎಮ್ಮೆ ತಳಿ; ಹೆಚ್ಚು ಕೊಬ್ಬಿನ ಹಾಲಿಗೆ ಹೆಸರಾಗಿದೆ."
+      }
+    },
+    "Sirohi": {
+      "name": {"en": "Sirohi", "kn": "ಸಿರೋಹಿ"},
+      "species": "goat",
+      "emoji": "🐐",
+      "type": {"en": "Dual-purpose (meat + milk)", "kn": "ದ್ವಿ-ಉದ್ದೇಶ (ಮಾಂಸ + ಹಾಲು)"},
+      "origin": {"en": "Sirohi, Rajasthan (reared in Karnataka)", "kn": "ಸಿರೋಹಿ, ರಾಜಸ್ಥಾನ (ಕರ್ನಾಟಕದಲ್ಲೂ ಸಾಕಲಾಗುತ್ತದೆ)"},
+      "traits": {
+        "en": ["Brown coat with light or dark patches", "Medium to large frame", "Flat, leaf-like drooping ears", "Hardy; grows well on stall feeding"],
+        "kn": ["ಕಂದು ಮೈ ಮೇಲೆ ತಿಳಿ/ಗಾಢ ಮಚ್ಚೆಗಳು", "ಮಧ್ಯಮದಿಂದ ದೊಡ್ಡ ದೇಹ", "ಎಲೆಯಂತಹ ಜೋತು ಕಿವಿಗಳು", "ಕೊಟ್ಟಿಗೆ ಸಾಕಣೆಯಲ್ಲಿ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುತ್ತದೆ"]
+      },
+      "about": {
+        "en": "A popular dual-purpose goat for meat and milk, widely farmed in stall-fed units.",
+        "kn": "ಮಾಂಸ ಮತ್ತು ಹಾಲಿಗಾಗಿ ಜನಪ್ರಿಯ ಮೇಕೆ ತಳಿ."
+      }
+    }
+  },
+  "species": {
+    "cattle": {
+      "name": {"en": "Cattle", "kn": "ದನ"},
+      "vitals": [
+        {"label": {"en": "Body temperature", "kn": "ದೇಹದ ಉಷ್ಣತೆ"}, "value": "38.0–39.3 °C"},
+        {"label": {"en": "Heart rate", "kn": "ಹೃದಯ ಬಡಿತ"}, "value": "48–84 /min"},
+        {"label": {"en": "Breathing rate", "kn": "ಉಸಿರಾಟದ ದರ"}, "value": "10–30 /min"},
+        {"label": {"en": "Rumen movements", "kn": "ಮೆಲುಕು ಚಲನೆ"}, "value": "1–2 /min"}
+      ],
+      "vaccines": [
+        {"en": "FMD (foot-and-mouth): every 6 months", "kn": "ಕಾಲು-ಬಾಯಿ ರೋಗ: ಪ್ರತಿ 6 ತಿಂಗಳು"},
+        {"en": "HS and Black Quarter: yearly, before monsoon", "kn": "ಗಳಲೆ ರೋಗ ಮತ್ತು ಚಪ್ಪೆ ರೋಗ: ವರ್ಷಕ್ಕೊಮ್ಮೆ, ಮುಂಗಾರಿನ ಮೊದಲು"},
+        {"en": "Lumpy Skin Disease: yearly", "kn": "ಚರ್ಮಗಂಟು ರೋಗ: ವರ್ಷಕ್ಕೊಮ್ಮೆ"},
+        {"en": "Brucellosis: female calves, once at 4–8 months", "kn": "ಬ್ರೂಸೆಲ್ಲೋಸಿಸ್: ಹೆಣ್ಣು ಕರುಗಳಿಗೆ 4–8 ತಿಂಗಳಲ್ಲಿ ಒಮ್ಮೆ"}
+      ]
+    },
+    "buffalo": {
+      "name": {"en": "Buffalo", "kn": "ಎಮ್ಮೆ"},
+      "vitals": [
+        {"label": {"en": "Body temperature", "kn": "ದೇಹದ ಉಷ್ಣತೆ"}, "value": "37.5–38.5 °C"},
+        {"label": {"en": "Heart rate", "kn": "ಹೃದಯ ಬಡಿತ"}, "value": "40–60 /min"},
+        {"label": {"en": "Breathing rate", "kn": "ಉಸಿರಾಟದ ದರ"}, "value": "18–30 /min"},
+        {"label": {"en": "Rumen movements", "kn": "ಮೆಲುಕು ಚಲನೆ"}, "value": "1–2 /min"}
+      ],
+      "vaccines": [
+        {"en": "FMD (foot-and-mouth): every 6 months", "kn": "ಕಾಲು-ಬಾಯಿ ರೋಗ: ಪ್ರತಿ 6 ತಿಂಗಳು"},
+        {"en": "HS (haemorrhagic septicaemia): yearly, before monsoon", "kn": "ಗಳಲೆ ರೋಗ: ವರ್ಷಕ್ಕೊಮ್ಮೆ, ಮುಂಗಾರಿನ ಮೊದಲು"},
+        {"en": "Brucellosis: female calves, once at 4–8 months", "kn": "ಬ್ರೂಸೆಲ್ಲೋಸಿಸ್: ಹೆಣ್ಣು ಕರುಗಳಿಗೆ 4–8 ತಿಂಗಳಲ್ಲಿ ಒಮ್ಮೆ"}
+      ]
+    },
+    "sheep": {
+      "name": {"en": "Sheep", "kn": "ಕುರಿ"},
+      "vitals": [
+        {"label": {"en": "Body temperature", "kn": "ದೇಹದ ಉಷ್ಣತೆ"}, "value": "38.5–40.0 °C"},
+        {"label": {"en": "Heart rate", "kn": "ಹೃದಯ ಬಡಿತ"}, "value": "70–90 /min"},
+        {"label": {"en": "Breathing rate", "kn": "ಉಸಿರಾಟದ ದರ"}, "value": "12–20 /min"},
+        {"label": {"en": "Rumen movements", "kn": "ಮೆಲುಕು ಚಲನೆ"}, "value": "1–2 /min"}
+      ],
+      "vaccines": [
+        {"en": "PPR: every 3 years", "kn": "ಪಿಪಿಆರ್: ಪ್ರತಿ 3 ವರ್ಷ"},
+        {"en": "Enterotoxaemia: yearly, before monsoon", "kn": "ಕರುಳುಬೇನೆ (ಎಂಟರೋಟಾಕ್ಸೀಮಿಯಾ): ವರ್ಷಕ್ಕೊಮ್ಮೆ"},
+        {"en": "Sheep pox: yearly", "kn": "ಕುರಿ ಸಿಡುಬು: ವರ್ಷಕ್ಕೊಮ್ಮೆ"},
+        {"en": "Deworming: every 3–4 months", "kn": "ಜಂತುನಾಶಕ: ಪ್ರತಿ 3–4 ತಿಂಗಳು"}
+      ]
+    },
+    "goat": {
+      "name": {"en": "Goat", "kn": "ಮೇಕೆ"},
+      "vitals": [
+        {"label": {"en": "Body temperature", "kn": "ದೇಹದ ಉಷ್ಣತೆ"}, "value": "38.5–40.0 °C"},
+        {"label": {"en": "Heart rate", "kn": "ಹೃದಯ ಬಡಿತ"}, "value": "70–90 /min"},
+        {"label": {"en": "Breathing rate", "kn": "ಉಸಿರಾಟದ ದರ"}, "value": "12–20 /min"},
+        {"label": {"en": "Rumen movements", "kn": "ಮೆಲುಕು ಚಲನೆ"}, "value": "1–2 /min"}
+      ],
+      "vaccines": [
+        {"en": "PPR: every 3 years", "kn": "ಪಿಪಿಆರ್: ಪ್ರತಿ 3 ವರ್ಷ"},
+        {"en": "Enterotoxaemia: yearly, before monsoon", "kn": "ಕರುಳುಬೇನೆ (ಎಂಟರೋಟಾಕ್ಸೀಮಿಯಾ): ವರ್ಷಕ್ಕೊಮ್ಮೆ"},
+        {"en": "Goat pox: yearly", "kn": "ಮೇಕೆ ಸಿಡುಬು: ವರ್ಷಕ್ಕೊಮ್ಮೆ"},
+        {"en": "Deworming: every 3–4 months", "kn": "ಜಂತುನಾಶಕ: ಪ್ರತಿ 3–4 ತಿಂಗಳು"}
+      ]
+    }
+  },
+  "observe": [
+    {"en": "Eating, drinking and chewing cud normally", "kn": "ಸಾಮಾನ್ಯವಾಗಿ ತಿನ್ನುವುದು, ಕುಡಿಯುವುದು, ಮೆಲುಕು ಹಾಕುವುದು"},
+    {"en": "Dung and urine look normal", "kn": "ಸಗಣಿ ಮತ್ತು ಮೂತ್ರ ಸಾಮಾನ್ಯವಾಗಿದೆ"},
+    {"en": "No nasal or eye discharge, no cough", "kn": "ಮೂಗು/ಕಣ್ಣಿನಿಂದ ಸ್ರಾವವಿಲ್ಲ, ಕೆಮ್ಮಿಲ್ಲ"},
+    {"en": "Walks normally; no limping or swelling", "kn": "ಸಾಮಾನ್ಯವಾಗಿ ನಡೆಯುತ್ತದೆ; ಕುಂಟುವಿಕೆ/ಊತವಿಲ್ಲ"},
+    {"en": "No sores in mouth, feet or skin", "kn": "ಬಾಯಿ, ಕಾಲು, ಚರ್ಮದಲ್ಲಿ ಹುಣ್ಣುಗಳಿಲ್ಲ"},
+    {"en": "Udder soft, milk normal (milking animals)", "kn": "ಕೆಚ್ಚಲು ಮೃದು, ಹಾಲು ಸಾಮಾನ್ಯ"},
+    {"en": "Good body condition, shiny coat", "kn": "ಉತ್ತಮ ದೇಹ ಸ್ಥಿತಿ, ಹೊಳೆಯುವ ಚರ್ಮ"}
+  ],
+  "redFlags": [
+    {"en": "High fever / very hot body", "kn": "ಹೆಚ್ಚು ಜ್ವರ / ದೇಹ ತುಂಬಾ ಬಿಸಿ"},
+    {"en": "Not eating for more than a day", "kn": "ಒಂದು ದಿನಕ್ಕಿಂತ ಹೆಚ್ಚು ತಿನ್ನುತ್ತಿಲ್ಲ"},
+    {"en": "Swollen left belly (bloat)", "kn": "ಎಡ ಹೊಟ್ಟೆ ಉಬ್ಬುವುದು (ಹೊಟ್ಟೆ ಉಬ್ಬರ)"},
+    {"en": "Bleeding, or blood in dung or urine", "kn": "ರಕ್ತಸ್ರಾವ, ಅಥವಾ ಸಗಣಿ/ಮೂತ್ರದಲ್ಲಿ ರಕ್ತ"},
+    {"en": "Cannot stand or is shaking", "kn": "ನಿಲ್ಲಲು ಆಗುತ್ತಿಲ್ಲ ಅಥವಾ ನಡುಗುತ್ತಿದೆ"},
+    {"en": "Heavy breathing or drooling", "kn": "ಜೋರಾದ ಉಸಿರಾಟ ಅಥವಾ ಜೊಲ್ಲು ಸುರಿಸುವುದು"},
+    {"en": "Difficult calving / kidding", "kn": "ಕಷ್ಟದ ಹೆರಿಗೆ"}
+  ]
+}

@@ -1,0 +1,182 @@
+{
+ "MobileNetV3-Large": {
+  "test_acc": 0.915,
+  "test_acc_ci": [
+   0.885,
+   0.942
+  ],
+  "test_bacc": 0.909,
+  "test_bacc_ci": [
+   0.871,
+   0.942
+  ],
+  "field_only_acc": 1.0,
+  "field_n": 87,
+  "val_bacc": 0.913,
+  "params_M": 4.21,
+  "per_breed": {
+   "Bidri": {
+    "n": 24,
+    "precision": 0.76,
+    "recall": 0.792,
+    "f1": 0.776
+   },
+   "Deoni": {
+    "n": 82,
+    "precision": 0.961,
+    "recall": 0.902,
+    "f1": 0.931
+   },
+   "Gir": {
+    "n": 66,
+    "precision": 0.968,
+    "recall": 0.924,
+    "f1": 0.946
+   },
+   "Hallikar": {
+    "n": 61,
+    "precision": 0.866,
+    "recall": 0.951,
+    "f1": 0.906
+   },
+   "Kenguri": {
+    "n": 36,
+    "precision": 0.939,
+    "recall": 0.861,
+    "f1": 0.899
+   },
+   "Murrah": {
+    "n": 33,
+    "precision": 0.865,
+    "recall": 0.97,
+    "f1": 0.914
+   },
+   "Sirohi": {
+    "n": 28,
+    "precision": 0.964,
+    "recall": 0.964,
+    "f1": 0.964
+   }
+  }
+ },
+ "EfficientNet-B0": {
+  "test_acc": 0.942,
+  "test_acc_ci": [
+   0.915,
+   0.967
+  ],
+  "test_bacc": 0.927,
+  "test_bacc_ci": [
+   0.893,
+   0.959
+  ],
+  "field_only_acc": 1.0,
+  "field_n": 87,
+  "val_bacc": 0.929,
+  "params_M": 4.02,
+  "per_breed": {
+   "Bidri": {
+    "n": 24,
+    "precision": 0.857,
+    "recall": 0.75,
+    "f1": 0.8
+   },
+   "Deoni": {
+    "n": 82,
+    "precision": 0.975,
+    "recall": 0.939,
+    "f1": 0.957
+   },
+   "Gir": {
+    "n": 66,
+    "precision": 0.942,
+    "recall": 0.985,
+    "f1": 0.963
+   },
+   "Hallikar": {
+    "n": 61,
+    "precision": 0.952,
+    "recall": 0.967,
+    "f1": 0.959
+   },
+   "Kenguri": {
+    "n": 36,
+    "precision": 1.0,
+    "recall": 0.917,
+    "f1": 0.957
+   },
+   "Murrah": {
+    "n": 33,
+    "precision": 0.914,
+    "recall": 0.97,
+    "f1": 0.941
+   },
+   "Sirohi": {
+    "n": 28,
+    "precision": 0.871,
+    "recall": 0.964,
+    "f1": 0.915
+   }
+  }
+ },
+ "EfficientNet-B2": {
+  "test_acc": 0.942,
+  "test_acc_ci": [
+   0.915,
+   0.967
+  ],
+  "test_bacc": 0.925,
+  "test_bacc_ci": [
+   0.891,
+   0.958
+  ],
+  "field_only_acc": 1.0,
+  "field_n": 87,
+  "val_bacc": 0.942,
+  "params_M": 7.71,
+  "per_breed": {
+   "Bidri": {
+    "n": 24,
+    "precision": 1.0,
+    "recall": 0.708,
+    "f1": 0.829
+   },
+   "Deoni": {
+    "n": 82,
+    "precision": 0.975,
+    "recall": 0.939,
+    "f1": 0.957
+   },
+   "Gir": {
+    "n": 66,
+    "precision": 0.942,
+    "recall": 0.985,
+    "f1": 0.963
+   },
+   "Hallikar": {
+    "n": 61,
+    "precision": 0.967,
+    "recall": 0.967,
+    "f1": 0.967
+   },
+   "Kenguri": {
+    "n": 36,
+    "precision": 0.895,
+    "recall": 0.944,
+    "f1": 0.919
+   },
+   "Murrah": {
+    "n": 33,
+    "precision": 0.914,
+    "recall": 0.97,
+    "f1": 0.941
+   },
+   "Sirohi": {
+    "n": 28,
+    "precision": 0.871,
+    "recall": 0.964,
+    "f1": 0.915
+   }
+  }
+ }
+}

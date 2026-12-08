@@ -1,0 +1,29 @@
+{
+ "file": "jagruthi_effnetb2_v1.tflite",
+ "model": "EfficientNet-B2 (timm), partial fine-tune, dataset v1",
+ "input_size": 256,
+ "layout": "NHWC float32",
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "labels": [
+  "Bidri",
+  "Deoni",
+  "Gir",
+  "Hallikar",
+  "Kenguri",
+  "Murrah",
+  "Sirohi"
+ ],
+ "confidence_threshold": 0.5,
+ "test_accuracy": 0.942,
+ "test_balanced_accuracy": 0.925,
+ "trained": "2026-11-29"
+}
